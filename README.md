@@ -36,14 +36,14 @@
 ```yaml
 name: "Gunagaran S K"
 role: "Software Engineer · AI/ML Engineer · Full Stack Developer"
-education: "B.E. Computer Science Engineering, Sri Sairam Institute of Technology (2024 - 2028)"
+education: "B.E. Computer Science Engineering, Sri Sairam Institute of Technology (2024 - 2028)."
 leadership: "Secretary, IEEE Computer Society"
 focus: ["Computer Vision", "Accessibility Engineering", "Full Stack Systems", "SDG-Aligned Products"]
 ```
 
-I'm a Computer Science Engineering student who builds **production-grade, AI-powered software** — not tutorials, not toy projects. My work spans in-browser computer vision systems, semantic AI platforms, and full-stack SaaS applications, engineered with the same rigor expected in professional software teams.
+I'm a Computer Science Engineering student who builds **production-grade, AI-powered software** — not tutorials, not toy projects. My work spans in-browser computer vision systems, semantic AI platforms, and full-stack SaaS applications, engineered with the same rigor professional software teams expect.
 
-I engineer with a **product mindset**: every system I build is designed around real users, measurable performance, and long-term maintainability — from a zero-backend Braille detection engine running entirely in the browser, to a resume-screening platform that cut manual effort by 70% through semantic matching.
+I engineer with a **product mindset**: every system I build is designed around real users, measurable performance, and long-term maintainability — from a zero-backend Braille detection engine running entirely in the browser to a resume-screening platform that cut manual effort by 70% through semantic matching.
 
 As **Secretary of the IEEE Computer Society**, I lead technical programming, coordinate cross-functional teams, and connect students with industry practitioners — translating engineering skill into organizational impact.
 
@@ -129,7 +129,7 @@ Engineered a custom preprocessing pipeline using the Canvas API — grayscale co
 <summary><b>🔹 SkillLens AI — Resume Screening & Candidate Ranking</b></summary>
 <br/>
 
-AI-driven resume screening platform that semantically matches candidates to job descriptions using sentence embeddings and cosine similarity — replacing brittle keyword-matching with true semantic understanding.
+AI-driven resume screening platform that semantically matches candidates to job descriptions using sentence embeddings and cosine similarity, replacing brittle keyword matching with true semantic understanding.
 
 | Attribute | Detail |
 |---|---|
@@ -168,7 +168,7 @@ Built a fully responsive shopping interface with product filtering, dynamic cart
 ## 🟣 Experience
 
 ### Secretary — IEEE Computer Society
-**Sri Sairam Institute of Technology** | 2025 – Present
+**Sri Sairam Institute of Technology** | 2027 – Present
 
 Leading technical programming and chapter operations for the IEEE Computer Society student chapter, bridging students with industry professionals through structured events and workshops.
 
@@ -235,16 +235,6 @@ Leading technical programming and chapter operations for the IEEE Computer Socie
 
 <a href="https://leetcode.com/Gunagaran-S-K"><img src="https://img.shields.io/badge/LeetCode-1a1a2e?style=for-the-badge&logo=leetcode&logoColor=FFA116"/></a>
 <a href="https://www.geeksforgeeks.org/user/gunagaran"><img src="https://img.shields.io/badge/GeeksforGeeks-1a1a2e?style=for-the-badge&logo=geeksforgeeks&logoColor=2F8D46"/></a>
-</div>
-
----
-
-## 🟣 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Guna-garan&theme=redical&bg_color=0D0221&color=B794F6&line=8A2BE2&point=E4D8FF&hide_border=true"/>
-
 </div>
 
 ---
